@@ -1,5 +1,7 @@
 # QPCS — Quantum & Physics Cryptography Suite
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164595.svg)](https://doi.org/10.5281/zenodo.25164595)
+
 Cuatro módulos de criptografía —cuántica, post-cuántica, caótica y entropía física— implementados, medidos y verificados.
 
 [![CI](https://github.com/cmartinezmeco/qpcs/actions/workflows/ci.yml/badge.svg)](https://github.com/cmartinezmeco/qpcs/actions/workflows/ci.yml)
